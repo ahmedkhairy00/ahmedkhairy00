@@ -1,18 +1,22 @@
-# Ahmed Khairy
+<img src="./assets/banner.svg" alt="Ahmed Khairy, full-stack developer: Angular and .NET" width="100%" />
 
 **Full-stack developer. Angular on the front end, .NET on the back end.**
 
 I build production web apps: role-based dashboards, multi-tenant platforms and REST APIs. Currently at JCToday in Cairo, working on the Angular side of two live platforms and shipping backend features across three ASP.NET Core applications.
 
 Based in Giza, Egypt. Open to all opportunities.
-Email: ahmedkhairy201628@gmail.com | LinkedIn: in/ahmed-khairy-3a7649209
 
-## What I work with
+## Stack
 
-- **Frontend:** Angular 19 (standalone components, Angular Material, RxJS, route guards, HTTP interceptors, OnPush), TypeScript, HTML5, CSS3, SCSS, Tailwind CSS
-- **Backend:** C#, ASP.NET Core Web API, Entity Framework Core, LINQ, REST API design, JWT authentication, AutoMapper, dependency injection, xUnit
-- **Data:** SQL Server, T-SQL, relational schema design, EF Core migrations
-- **Tooling:** Git, GitHub, Postman, Swagger, Docker (basics)
+<img src="https://img.shields.io/badge/Angular_19-DD0031?logo=angular&logoColor=white" alt="Angular 19" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white" alt=".NET" /> <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/EF_Core-512BD4" alt="Entity Framework Core" /> <img src="https://img.shields.io/badge/SQL_Server-CC2927?logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+<img src="https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white" alt="Stripe" /> <img src="https://img.shields.io/badge/xUnit-512BD4" alt="xUnit" />
+
+Angular 19 with standalone components, Angular Material, RxJS and route guards. ASP.NET Core Web API with EF Core on SQL Server, JWT authentication, AutoMapper, and integration tests over `WebApplicationFactory`.
+
+## Stats
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmedkhairy00&theme=default" alt="Ahmed's GitHub activity, contributions and repositories" width="100%" />
 
 ## Selected work
 
@@ -51,4 +55,6 @@ Splitting one shared clinic dashboard into separate per-role dashboards (admin, 
 ## Get in touch
 
 Open to full-stack and frontend roles in Angular and .NET, anywhere.
-ahmedkhairy201628@gmail.com
+Email: ahmedkhairy201628@gmail.com | LinkedIn: in/ahmed-khairy-3a7649209
+
+<img src="https://komarev.com/ghpvc/?username=ahmedkhairy00&label=Profile%20views&color=C9A227&style=flat" alt="Profile views" />
