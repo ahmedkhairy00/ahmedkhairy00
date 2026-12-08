@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-label="Ahmed Khairy, full-stack developer: Angular and .NET">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0C10"/>
+      <stop offset="1" stop-color="#15161B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9A227"/>
+      <stop offset="1" stop-color="#E4C25C"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="180" fill="url(#bg)"/>
+  <rect x="0" y="0" width="900" height="4" fill="url(#gold)"/>
+  <text x="48" y="82" fill="#F5F3EE" font-family="Georgia, 'Times New Roman', serif" font-size="44" letter-spacing="0.5">Ahmed Khairy</text>
+  <text x="48" y="118" fill="#C9A227" font-family="Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2.6">FULL-STACK DEVELOPER</text>
+  <text x="48" y="146" fill="#9A9AA2" font-family="Helvetica, Arial, sans-serif" font-size="15">Angular on the front end · .NET on the back end</text>
+  <g fill="#C9A227" opacity="0.9">
+    <circle cx="826" cy="40" r="3"/><circle cx="846" cy="40" r="3"/><circle cx="866" cy="40" r="3"/>
+  </g>
+</svg>
